@@ -55,7 +55,7 @@ services:
 * `sudo docker-compose run web rails new . --force --database=postgresql --skip-bundle`
 * `sudo chown -R $USER:$USER .` 
   * `$USER` is your ubuntu username
-* `docker-compose build`
+* `sudo docker-compose build`
 
 ### Connect the database
 
