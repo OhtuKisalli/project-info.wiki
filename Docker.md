@@ -50,7 +50,7 @@ This message shows that your installation appears to be working correctly.
 * pull container
   * `sudo docker pull prakhar1989/static-site`
 * Run application with a specified port and a nickname
-  * `docker run -d -p 8002:80 --name anynickname prakhar1989/static-site`
+  * `sudo docker run -d -p 8002:80 --name anynickname prakhar1989/static-site`
   * `-p 8002:80`: forward connections from host (ubuntu) port 8002 to container port 80. Application running on container is listening on port 80.
   * `-d`: run in _detached mode_ (in the backround)
   * `--name anynickname` sets gives the container a name: _"anynickname"_
@@ -58,6 +58,8 @@ This message shows that your installation appears to be working correctly.
   * or `curl localhost:8002`
 * See containers ports
   * `sudo docker port anynickname`
+  * should show: `80/tcp -> 0.0.0.0:8002`
+  * which mean that container port `80/tcp` is forwarded to hostmachines `8002`
 * Stop detached container
   * `sudo docker stop anynickname`
 * Re-start a stopped container
