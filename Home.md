@@ -1,1 +1,2 @@
-Welcome to the project-info wiki!
+This wiki has instructions on:
+* [Installing docker](https://github.com/OhtuKisalli/project-info/wiki/Docker)
