@@ -135,4 +135,53 @@ web_1  | /usr/local/bundle/gems/puma-3.7.0/lib/puma/thread_pool.rb:120:in `block
 * `bundle install`
 * `RAILS_ENV=production rake secret`
 * Got: `6e3a4197e2f6912184635f96da9e6862dcc298304b79fb0fffe25d2a9d8b504ec9cf73d1dfcecec230cc3afa6d424bc4cbc238fe9f0f38224b301663a5555dbc`
-* 
+* error solved
+* Database error:
+```
+>sudo docker-compose run web rails db:create
+could not connect to server: No such file or directory
+	Is the server running locally and accepting
+	connections on Unix domain socket "/var/run/postgresql/.s.PGSQL.5432"?
+Couldn't create database for {"adapter"=>"postgresql", "encoding"=>"unicode", "pool"=>5, "database"=>"myapp_development"}
+rails aborted!
+PG::ConnectionBad: could not connect to server: No such file or directory
+	Is the server running locally and accepting
+	connections on Unix domain socket "/var/run/postgresql/.s.PGSQL.5432"?
+/usr/local/bundle/gems/activerecord-5.0.1/lib/active_record/connection_adapters/postgresql_adapter.rb:671:in `initialize'
+/usr/local/bundle/gems/activerecord-5.0.1/lib/active_record/connection_adapters/postgresql_adapter.rb:671:in `new'
+/usr/local/bundle/gems/activerecord-5.0.1/lib/active_record/connection_adapters/postgresql_adapter.rb:671:in `connect'
+/usr/local/bundle/gems/activerecord-5.0.1/lib/active_record/connection_adapters/postgresql_adapter.rb:217:in `initialize'
+/usr/local/bundle/gems/activerecord-5.0.1/lib/active_record/connection_adapters/postgresql_adapter.rb:37:in `new'
+/usr/local/bundle/gems/activerecord-5.0.1/lib/active_record/connection_adapters/postgresql_adapter.rb:37:in `postgresql_connection'
+/usr/local/bundle/gems/activerecord-5.0.1/lib/active_record/connection_adapters/abstract/connection_pool.rb:729:in `new_connection'
+/usr/local/bundle/gems/activerecord-5.0.1/lib/active_record/connection_adapters/abstract/connection_pool.rb:773:in `checkout_new_connection'
+/usr/local/bundle/gems/activerecord-5.0.1/lib/active_record/connection_adapters/abstract/connection_pool.rb:752:in `try_to_checkout_new_connection'
+/usr/local/bundle/gems/activerecord-5.0.1/lib/active_record/connection_adapters/abstract/connection_pool.rb:713:in `acquire_connection'
+/usr/local/bundle/gems/activerecord-5.0.1/lib/active_record/connection_adapters/abstract/connection_pool.rb:490:in `checkout'
+/usr/local/bundle/gems/activerecord-5.0.1/lib/active_record/connection_adapters/abstract/connection_pool.rb:364:in `connection'
+/usr/local/bundle/gems/activerecord-5.0.1/lib/active_record/connection_adapters/abstract/connection_pool.rb:883:in `retrieve_connection'
+/usr/local/bundle/gems/activerecord-5.0.1/lib/active_record/connection_handling.rb:128:in `retrieve_connection'
+/usr/local/bundle/gems/activerecord-5.0.1/lib/active_record/connection_handling.rb:91:in `connection'
+/usr/local/bundle/gems/activerecord-5.0.1/lib/active_record/tasks/postgresql_database_tasks.rb:6:in `connection'
+/usr/local/bundle/gems/activerecord-5.0.1/lib/active_record/tasks/postgresql_database_tasks.rb:15:in `create'
+/usr/local/bundle/gems/activerecord-5.0.1/lib/active_record/tasks/database_tasks.rb:109:in `create'
+/usr/local/bundle/gems/activerecord-5.0.1/lib/active_record/tasks/database_tasks.rb:129:in `block in create_current'
+/usr/local/bundle/gems/activerecord-5.0.1/lib/active_record/tasks/database_tasks.rb:292:in `block in each_current_configuration'
+/usr/local/bundle/gems/activerecord-5.0.1/lib/active_record/tasks/database_tasks.rb:291:in `each'
+/usr/local/bundle/gems/activerecord-5.0.1/lib/active_record/tasks/database_tasks.rb:291:in `each_current_configuration'
+/usr/local/bundle/gems/activerecord-5.0.1/lib/active_record/tasks/database_tasks.rb:128:in `create_current'
+/usr/local/bundle/gems/activerecord-5.0.1/lib/active_record/railties/databases.rake:27:in `block (2 levels) in <top (required)>'
+/usr/local/bundle/gems/railties-5.0.1/lib/rails/commands/rake_proxy.rb:14:in `block in run_rake_task'
+/usr/local/bundle/gems/railties-5.0.1/lib/rails/commands/rake_proxy.rb:11:in `run_rake_task'
+/usr/local/bundle/gems/railties-5.0.1/lib/rails/commands/commands_tasks.rb:51:in `run_command!'
+/usr/local/bundle/gems/railties-5.0.1/lib/rails/commands.rb:18:in `<top (required)>'
+bin/rails:4:in `require'
+bin/rails:4:in `<main>'
+Tasks: TOP => db:create
+(See full trace by running task with --trace)
+juhapekm@dhcp-asv-114:~/Git_projects/OhtuProjekti/Docker$ 
+>sudo docker-compose stop
+Stopping docker_web_1 ... done
+Stopping docker_db_1 ... done
+juhapekm@dhcp-asv-114:~/Git_projects/OhtuProjekti/Docker$
+```
