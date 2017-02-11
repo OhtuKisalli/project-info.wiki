@@ -8,7 +8,7 @@ Refer to original tutorial for more information.
 ## Steps
 
 ### Composer and project folder
-* (Install composer)[https://docs.docker.com/compose/install/]
+* [Install composer](https://docs.docker.com/compose/install/)
 * Make a folder for your app
   * `mkdir ror-docker-tutorial`, `cd ror-docker-tutorial`
 
@@ -34,7 +34,8 @@ gem 'rails', '5.0.0.1'
   * `touch Gemfile.lock`
   * `nano docker-composer.yml`
   * add following:
-  ```
+ 
+```
 version: '2'
 services:
   db:
