@@ -77,7 +77,7 @@ test:
 ```
 * boot up the app with `sudo docker-compose up`
 * open an another terminal window and run:
-* `docker-compose run web rails db:create`
+* `docker-compose run web rake db:create`
 * Now you should see a 'hello world' on (http://localhost:3000/)[http://localhost:3000/]
 
 ### Stop and restart
