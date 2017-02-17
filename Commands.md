@@ -28,6 +28,9 @@ Enter rails console
 
 `root@6664b22c6e6d:/myapp# rails c`
 
+Database migration (from `root@6664b22c6e6d:/myapp#`)
+
+`rake db:migrate`
 
 ### TODO
 
