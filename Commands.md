@@ -1,3 +1,25 @@
+Builds, (re)creates, starts, and links the container 
+* `sudo docker-compose up`
+
+List a docker-compose services
+* `sudo docker-compose ps`
+
+Stop a docker containers
+* `sudo docker-compose stop`
+
+> Try now `sudo docker-compose ps`
+
+"List normal containers"
+* `sudo docker ps`
+
+Restart stopped docker containers
+* `sudo docker-compose stop`
+
+Stop containers and remove containers, networks, volumes, and images created by up.
+* `sudo docker-compose down`
+
+---
+
 Enter docker bash
 
 `sudo docker exec -it dockertwo_web_1 /bin/bash`
