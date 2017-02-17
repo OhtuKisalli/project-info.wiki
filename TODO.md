@@ -4,7 +4,7 @@
 - [x] Docker hello world tutoriaali
 - [x] Docker-compose (rails+postgres) tutoriaali
 - [x] Postgres tietokanta tallentaa railsin tietoa
-- [ ] Tietokanta pysyy tallessa dockerin uudelleen käynnistyksessä
+- [x] Tietokanta pysyy tallessa dockerin uudelleen käynnistyksessä
 - [ ] Image docker hubiin
 - [ ] Yo. toiminnot palvelimella
 - [ ] Dev ja production ympäristöt
