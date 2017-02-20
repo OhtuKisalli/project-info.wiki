@@ -49,7 +49,7 @@ services:
   * `PG::ConnectionBad (could not translate host name "db" to address: Name or service not known
 ):`
 
-## Palvelimella:
+## Palvelimelle pullaus:
 
 Pullattu image kansiossa: `juhapekkam@mluukkai:~/docker-pull-test$`  
 
@@ -90,6 +90,8 @@ Mutta sovelluksen käynnistäminen ei onnistu:
 root@f331a9f0b61e:/dockerbeerapp# rails server
 Killed
 ```
+
+## Seuraavaksi
 
 Paikallisesti sain tämän kuitenkin toimimaan, joten seuraava vaihe olisi:
 * paikallisesti docker-compose.yml konfiguraatio käyttämään DockerHubista löytyvää imagea [juhapekka/helloratebeer](https://hub.docker.com/r/juhapekka/helloratebeer/)
