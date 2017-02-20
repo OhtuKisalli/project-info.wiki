@@ -5,7 +5,7 @@
 - [x] Docker-compose (rails+postgres) tutoriaali
 - [x] Postgres tietokanta tallentaa railsin tietoa
 - [x] Tietokanta pysyy tallessa dockerin uudelleen käynnistyksessä
-- [ ] Image docker hubiin
+- [x] Image docker hubiin
 - [ ] Yo. toiminnot palvelimella
 - [ ] Dev ja production ympäristöt
 - [ ] Kisalli.server koodi paikallisesti dockerin sisään
