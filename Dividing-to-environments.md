@@ -123,3 +123,5 @@ Running with these settings:
 ```
 docker-compose -f docker-compose.yml -f docker-compose.production.yml up -d
 ```
+
+> Note: This should be updated to use image from dockerhub instead of building from source code on production server
