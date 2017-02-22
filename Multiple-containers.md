@@ -3,7 +3,6 @@
 Following this tutorial [https://docs.docker.com/compose/rails/](https://docs.docker.com/compose/rails/)  
 Tested on Ubuntu Ubuntu 14.04.5 LTS  
 Refer to original tutorial for more information.
-[https://prakhar.me/docker-curriculum/](https://prakhar.me/docker-curriculum/)
 
 ## Steps
 
