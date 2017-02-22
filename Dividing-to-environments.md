@@ -51,11 +51,13 @@ services:
 **2. Development settings:**
 ```
 #docker-compose.override.yml
-web:
-  volumes:
-    - .:/dockerbeerapp
-  ports:
-    - "5555:3000"
+version: '2'
+services:
+  web:
+    volumes:
+      - .:/dockerbeerapp
+    ports:
+      - "5555:3000"
 ```
 
 Explanation:
@@ -73,9 +75,11 @@ Running with these settings:
 **3. Staging settings:**
 ```
 #docker-compose.staging.yml
-web:
-  ports:
-    - "4444:3000"
+version: '2'
+services:
+  web:
+    ports:
+      - "4444:3000"
 ```
 
 Explanation:
@@ -97,9 +101,11 @@ Explanation:
 **4. Production settings:**
 ```
 #docker-compose.override.yml
-web:
-  ports:
-    - "2000:3000"
+version: '2'
+services:
+  web:
+    ports:
+      - "2000:3000"
 ```
 
 Explanation:
