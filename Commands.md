@@ -28,6 +28,10 @@ Enter docker bash
 
 `sudo docker exec -it dockertwo_web_1 bash`
 
+or 
+
+`docker-compose run web bash`
+
 Enter rails console
 
 `root@6664b22c6e6d:/myapp# rails c`
