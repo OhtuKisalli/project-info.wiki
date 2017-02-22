@@ -125,3 +125,10 @@ docker-compose -f docker-compose.yml -f docker-compose.production.yml up -d
 ```
 
 > Note: This should be updated to use image from dockerhub instead of building from source code on production server
+
+> Note2: Connect docker environments to rails environments (defined in database.yml) 
+
+```
+environment:
+      RAILS_ENV: production
+```
