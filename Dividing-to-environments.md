@@ -68,7 +68,9 @@ Explanation:
   * application viewable on developer browser at [localhost:5555](http://localhost:5555/)
 
 Running with these settings:
-`docker-compose up`
+```
+docker-compose up
+```
 
 > These are now the default settings to allow easy local developing. Docker will read `docker-compose.yml` and `docker-compose.override.yml` by default.
 
@@ -90,7 +92,9 @@ Explanation:
   * Note that port `4444` needs to be opened from host machine to allow internet access 
 
 Running with these settings:
-`docker-compose -f docker-compose.yml -f production.yml up -d`
+```
+docker-compose -f docker-compose.yml -f docker-compose.staging.yml up -d
+```
 
 Explanation:
 * `-f` option tells docker-compose to use specific configuration files
@@ -100,7 +104,7 @@ Explanation:
 
 **4. Production settings:**
 ```
-#docker-compose.override.yml
+#docker-compose.production.yml
 version: '2'
 services:
   web:
@@ -114,3 +118,8 @@ Explanation:
 * `ports`
   * forward host's port `2000` to container's port `3333`
   * * Note that port `2000` needs to be opened from host machine to allow internet access 
+
+Running with these settings:
+```
+docker-compose -f docker-compose.yml -f docker-compose.production.yml up -d
+```
