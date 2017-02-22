@@ -1,5 +1,9 @@
-Builds, (re)creates, starts, and links the container 
+Build the containers
+* `sudo docker-compose build`
+
+Build, (re)create, start, and link the containers
 * `sudo docker-compose up`
+* _Does not re-build! Build required to make local changes take effect inside container! (if no volume-connection is set up_
 
 List a docker-compose services
 * `sudo docker-compose ps`
