@@ -22,7 +22,7 @@ Stop containers and remove containers, networks, volumes, and images created by 
 
 Enter docker bash
 
-`sudo docker exec -it dockertwo_web_1 /bin/bash`
+`sudo docker exec -it dockertwo_web_1 bash`
 
 Enter rails console
 
